@@ -1,0 +1,32 @@
+# ---- Keil MDK 构建产物 ----
+Objects/
+Listings/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.sct
+*.dep
+*.build_log.htm
+*.htm
+
+# ---- Keil 用户界面状态（每台机器不同） ----
+*.uvguix.*
+*.uvguix
+
+# ---- 调试器日志 ----
+*.log
+JLinkLog.txt
+RTE/
+
+# ---- 编辑器 / 系统 ----
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
